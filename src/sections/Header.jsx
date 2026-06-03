@@ -2,6 +2,7 @@ import React from 'react'
 import { Icon } from "@iconify/react";
 import { TypeAnimation } from 'react-type-animation';
 import { HashLink as Link } from 'react-router-hash-link';
+import Resume from "../assets/Alaa Reda_Resume.pdf";
 
 function Header() {
   return (
@@ -39,7 +40,7 @@ function Header() {
             <Link smooth to="/#about" className="py-3 px-5 text-center gap-2 text-base
                  rounded-lg bg-(--btn1) hover:bg-(--btn2) cursor-pointer">Who am I?</Link>
             <a
-                // href={Resume}
+                href={Resume}
                 target="_blank"
                 rel="noreferrer"     
                 className="inline-flex justify-center items-center py-3 px-5 text-center gap-2
