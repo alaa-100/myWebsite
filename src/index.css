@@ -2,17 +2,49 @@
 
 :root {
   font-family: "Segoe UI", "Roboto", "Oxygen",
-    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  color: var(--txt);
+  background-color: var(--bg);
 }
 
-@media (prefers-color-scheme: light) {
-  
+.dark {
+  --txt: #ffffff;
+  --txt1: #99a1af;
+  --txt2: var(--txt);
+  --bg: #111827;
+  --l1:#364153;
+  --l2:#1e2939;
+  --foot: #1c2633;
+  --btn1:#155dfc;
+  --btn2:#193cb8;
+  --gradi1:#06b6d4;
+  scrollbar-color: var(--txt1) var(--foot);
+}
+
+.light {
+  --txt: #212529;
+  --txt1: #6c757d;
+  --txt2: var(--bg);
+  --bg: #e9ecef;
+  --l1: #dee2e6;
+  --l2: #f8f9fa;
+  --foot: #e9ecef;
+  --btn1: #0d6efd;
+  --btn2: #0b5ed7;
+  --gradi1: #74c0fc;
+  scrollbar-color: var(--txt1) var(--foot);
+}
+
+.pink {
+  --txt: #4a2c32;
+  --txt1: #8a5a64;
+  --txt2: var(--bg);
+  --bg: #f5cac3;
+  --l1: #e5989b;
+  --l2: #e9b4af;
+  --foot: #f2b5b0;
+  --btn1: #d63384;
+  --btn2: #b02a6f;
+  --gradi1: #f56488;
+  scrollbar-color: var(--txt1) var(--foot);
 }

@@ -1,16 +1,21 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import NavBar from './components/NavBar.jsx';
-import About from './sections/About.jsx';
-// import Home from './pages/Home.jsx'; // assuming your page with sections is here
+import { ThemeProvider } from './ThemeContext.jsx';
+import ThemePalette from './components/ThemePalette.jsx';
+import MainPage from "./pages/MainPage.jsx";
+import ErrorPage from "./pages/ErrorPage.jsx";
 
 function App() {
   return (
-    <BrowserRouter>
-      <NavBar />
-      <About/>
-      {/* <Routes></Routes> */}
-    </BrowserRouter>
+    <ThemeProvider>
+      <ThemePalette />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<MainPage/>} />
+          <Route path="*" element={<ErrorPage />} />
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
   );
 }
 
