@@ -9,7 +9,7 @@ function App() {
   return (
     <ThemeProvider>
       <ThemePalette />
-      <BrowserRouter>
+      <BrowserRouter basename="/myWebsite/">
         <Routes>
           <Route path="/" element={<MainPage/>} />
           <Route path="*" element={<ErrorPage />} />
