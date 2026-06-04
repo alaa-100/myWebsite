@@ -1,6 +1,6 @@
 function About() {
     return (
-        <section id="about" className="bg-(--l2) px-4 lg:px-12 pt-40 md:py-30 md:h-[90vh]">
+        <section id="about" className="bg-(--l2) px-4 lg:px-12 pt-40 lg:py-30 xl:h-[90vh]">
             <h2 className="text-4xl font-bold mb-2 md:mb-5">Welcome to my portfolio, where code never sleeps and
                 <span className="text-(--btn1)"> neither do I!</span></h2>
             <article className="text-(--txt1) py-10"> 

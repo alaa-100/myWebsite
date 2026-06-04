@@ -2,7 +2,7 @@ import { Icon } from "@iconify/react";
 function List({icon,color,title,items}){
     return(
         <div className="flex flex-col ">
-        <div className="bg-(--l1) rounded px-5 py-4 md:w-58 mb-4 flex items-center gap-4">
+        <div className="bg-(--l1) rounded px-5 py-4 xl:w-58 mb-4 flex items-center gap-4">
             <Icon icon={icon} color={color} width="20" height="20" className="sm:w-6 sm:h-6"/>
             <h4 className="font-bold flex-1">{title}</h4>
         </div>

@@ -23,9 +23,17 @@ function Activities() {
         }
     ];
     return (
-        <section id="activities" className="bg-(--l2) px-4 sm:px-8 md:px-12 py-20 md:py-20">
+        <section id="activities" className="bg-(--l2) px-4 sm:px-8 md:px-12 py-20">
             <h2 className="py-10 md:py-0 text-4xl md:text-6xl text-center font-bold mb-12 sm:mb-16">
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-(--gradi1) to-(--btn1)">
+                <span
+                    // className="text-transparent bg-clip-text bg-linear-to-r from-(--gradi1) to-(--btn1)"
+                    style={{
+                        backgroundImage:
+                            "linear-gradient(to right, var(--gradi1), var(--btn1))",
+                        WebkitBackgroundClip: "text",
+                        WebkitTextFillColor: "transparent",
+                    }}
+                >
                     Student Activites & NGOs</span> I've worked with
             </h2>
             <div className="grid gap-6 sm:gap-8 grid-cols-2 sm:grid-cols-2 md:grid-cols-4 mb-10 sm:w-4/5 mx-auto px-2">

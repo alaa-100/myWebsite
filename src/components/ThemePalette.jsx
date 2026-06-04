@@ -13,8 +13,9 @@ function ThemePalette() {
             absolute top-0 left-0 z-1
             h-6 w-6 rounded-full bg-[#111827] shadow-lg border border-(--l2)
             transition-all duration-300 ease-out hover:cursor-pointer
-            group-hover:-translate-x-5 group-hover:-translate-y-5
-          "
+            group-hover:-translate-x-5 group-hover:-translate-y-5 
+            group-focus-within:-translate-x-5 group-focus-within:-translate-y-5 
+            focus:z-10"
         />
 
         {/* Pink */}
@@ -24,8 +25,9 @@ function ThemePalette() {
             absolute top-0 left-0
             h-6 w-6 rounded-full bg-pink-400 shadow-lg border border-(--l2)
             transition-all duration-300 ease-out hover:cursor-pointer
-            group-hover:translate-x-2 group-hover:-translate-y-5
-          "
+            group-hover:translate-x-2 group-hover:-translate-y-5 
+            group-focus-within:translate-x-2 group-focus-within:-translate-y-5
+            focus:z-10"
         />
 
         {/* Light */}
@@ -35,8 +37,8 @@ function ThemePalette() {
             absolute top-0 left-0
             h-6 w-6 rounded-full bg-white shadow-lg border border-(--l2)
             transition-all duration-300 ease-out hover:cursor-pointer
-            group-hover:translate-y-1 
-          "
+            group-hover:translate-y-1 group-focus-within:translate-y-1 
+            focus:z-10"
         />
       </div>
     </div>

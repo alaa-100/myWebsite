@@ -30,7 +30,7 @@ function Projects() {
             description: "A web app built to help job seekers create professional resumes, improve ATS compatibility, match resumes with job descriptions, generate AI-powered cover letters, and assist recruiters in finding the best candidates.",
             tech: "Next.js App Router, TypeScript, Tailwind CSS, React Query, React Hook Form and Node.js, Open Router AI.",
             link: "https://github.com/alaa-100/AI-CV-Assistant",
-            link2:"https://github.com/mariam-ossama/AI-CV-Assistant-BE",
+            link2: "https://github.com/mariam-ossama/AI-CV-Assistant-BE",
             images: [p9, p10, p11, p12, p13, p14, p15, p16]
         },
         {
@@ -38,7 +38,7 @@ function Projects() {
             title: "Num2Verify",
             description: "DEPI grad project, a web app that provides virtual phone numbers for receiving messages, helping users avoid spam or access restricted services. For production use, licensing from the NTRA is required, and data sources must be coordinated.",
             tech: "React.js, Node.js.",
-            link:"https://github.com/MohamedAdel86/num2verify",
+            link: "https://github.com/MohamedAdel86/num2verify",
             images: [p1, p2, p3, p4, p5, p6]
         },
         {
@@ -46,7 +46,7 @@ function Projects() {
             title: "Tasty Tales",
             description: "ALX grad project, a web app which is born to show and populate recipes to its users. Its core goal is to create a platform that will enable users focusing on chefs and cooks to be guided by some of the well-taste recipes that ensure a delicious meal to be served.",
             tech: "React.js, Python.",
-            link:"https://github.com/oyadier/tasty_tales",
+            link: "https://github.com/oyadier/tasty_tales",
             images: [p7, p8]
         }
     ];
@@ -89,10 +89,18 @@ function Projects() {
     };
 
     return (
-        <section id="projects" className="bg-(--l2) px-8 md:px-12 py-12 sm:py-16 md:py-24">
+        <section id="projects" className="bg-(--l2) px-6 lg:px-12 py-12 sm:py-16 md:py-24">
             <div>
                 <h2 className="text-3xl sm:text-4xl md:text-6xl font-extrabold">
-                    Some <span className="text-transparent bg-clip-text bg-gradient-to-r from-(--gradi1) to-(--btn1)">
+                    Some <span 
+                    // className="text-transparent bg-clip-text bg-linear-to-r from-(--gradi1) to-(--btn1)"
+                        style={{
+                            backgroundImage:
+                                "linear-gradient(to right, var(--gradi1), var(--btn1))",
+                            WebkitBackgroundClip: "text",
+                            WebkitTextFillColor: "transparent",
+                        }}
+                    >
                         Previous</span> Projects
                 </h2>
                 <p className="text-(--txt1) text-2xl md:text-5xl font-semibold mb-10">
@@ -100,8 +108,8 @@ function Projects() {
             </div>
             <ol className="border-l-2 border-(--l2) pl-2 flex flex-col gap-8">
                 {projects.map((project) => (
-                    <li key={project.id} className="mb-10 relative flex flex-col md:flex-row gap-2">
-                        <Icon icon="pinhead:dot" width="20" height="20" className="absolute -left-4.5 top-1"/>
+                    <li key={project.id} className="mb-10 relative flex flex-col xl:flex-row gap-2">
+                        <Icon icon="pinhead:dot" width="20" height="20" className="absolute -left-4.5 top-1" />
                         <div>
                             <h3 className="pb-1 text-lg font-semibold">
                                 {project.title}
@@ -112,10 +120,10 @@ function Projects() {
                             <p className="text-(--txt1)">
                                 <span className="font-bold">Tools and Technologies:</span> {project.tech}
                                 <a href={project.link} target="_blank" >
-                                    <Icon icon="mdi:github" width="20" height="20" className="inline ml-3"/></a>
+                                    <Icon icon="mdi:github" width="20" height="20" className="inline ml-3" /></a>
                                 {project.link2 && (
                                     <a href={project.link2} target="_blank" >
-                                        <Icon icon="mdi:github" width="20" height="20" className="inline ml-1"/></a>
+                                        <Icon icon="mdi:github" width="20" height="20" className="inline ml-1" /></a>
                                 )}
                             </p>
                         </div>
@@ -143,7 +151,7 @@ function Projects() {
             </ol>
 
             {selectedImage && imageStack.length > 0 && (
-                <div 
+                <div
                     className="fixed inset-0 bg-black/90 flex items-center justify-center z-50"
                 >
                     <div className="relative w-full max-w-4xl">

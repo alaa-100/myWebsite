@@ -61,7 +61,7 @@ function Skills() {
             <p className="text-(--txt1) md:text-center text-base md:w-150 mx-auto">From front-end design to back-end coding, 
                 I have the full stack development skills needed to bring your digital vision to life.</p>
             </div>
-            <div className="flex flex-col md:flex-row gap-8 md:mt-12 md:justify-center">
+            <div className="flex flex-col lg:flex-row gap-8 md:mt-12 md:justify-center">
             {skills.map((skill) => (
                 <List
                     key={skill.id}
