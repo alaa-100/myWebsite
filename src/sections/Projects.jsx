@@ -45,7 +45,7 @@ function Projects() {
             id: "p1",
             title: "Tasty Tales",
             description: "ALX grad project, a web app which is born to show and populate recipes to its users. Its core goal is to create a platform that will enable users focusing on chefs and cooks to be guided by some of the well-taste recipes that ensure a delicious meal to be served.",
-            tech: "React.js, Python.",
+            tech: "React.js, FastAPI.",
             link: "https://github.com/oyadier/tasty_tales",
             images: [p7, p8]
         }
