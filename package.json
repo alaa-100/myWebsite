@@ -6,11 +6,17 @@
   "homepage": "https://alaa-100.github.io/myWebsite",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+
+    "build": "vite build",
+    "build:domain": "vite build --mode domain",
+
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+
+    "predeploy:domain": "npm run build:domain",
+    "deploy:domain": "gh-pages -d dist -b domain"
   },
   "dependencies": {
     "@iconify/react": "^6.0.2",

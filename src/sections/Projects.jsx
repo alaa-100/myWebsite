@@ -29,8 +29,7 @@ function Projects() {
             title: "AI CV Assistant",
             description: "A web app built to help job seekers create professional resumes, improve ATS compatibility, match resumes with job descriptions, generate AI-powered cover letters, and assist recruiters in finding the best candidates.",
             tech: "Next.js App Router, TypeScript, Tailwind CSS, React Query, React Hook Form and Node.js, Open Router AI.",
-            link: "https://github.com/alaa-100/AI-CV-Assistant",
-            link2: "https://github.com/mariam-ossama/AI-CV-Assistant-BE",
+            demo: "https://ai-cv-assistant-mu.vercel.app/",
             images: [p9, p10, p11, p12, p13, p14, p15, p16]
         },
         {
@@ -106,7 +105,7 @@ function Projects() {
                 <p className="text-(--txt1) text-2xl md:text-5xl font-semibold mb-10">
                     but I am eager to take on more. </p>
             </div>
-            <ol className="border-l-2 border-(--l2) pl-2 flex flex-col gap-8">
+            <ul className="border-l border-(--txt1)/30 pl-2 flex flex-col gap-8">
                 {projects.map((project) => (
                     <li key={project.id} className="mb-10 relative flex flex-col xl:flex-row gap-2">
                         <Icon icon="pinhead:dot" width="20" height="20" className="absolute -left-4.5 top-1" />
@@ -119,11 +118,15 @@ function Projects() {
                             </p>
                             <p className="text-(--txt1)">
                                 <span className="font-bold">Tools and Technologies:</span> {project.tech}
+                                {project.link && (
                                 <a href={project.link} target="_blank" >
                                     <Icon icon="mdi:github" width="20" height="20" className="inline ml-3" /></a>
-                                {project.link2 && (
-                                    <a href={project.link2} target="_blank" >
-                                        <Icon icon="mdi:github" width="20" height="20" className="inline ml-1" /></a>
+                                )}    
+                                {project.demo && (
+                                    <a href={project.demo} target="_blank" className="text-(--txt)">
+                                        <span className="font-bold ml-5 mr-1">Demo</span>
+                                        <Icon icon="majesticons:open" className="inline sm:w-5 sm:h-5"/></a>
+
                                 )}
                             </p>
                         </div>
@@ -148,7 +151,7 @@ function Projects() {
                         </div>
                     </li>
                 ))}
-            </ol>
+            </ul>
 
             {selectedImage && imageStack.length > 0 && (
                 <div

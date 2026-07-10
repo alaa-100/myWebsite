@@ -9,7 +9,7 @@ function App() {
   return (
     <ThemeProvider>
       <ThemePalette />
-      <BrowserRouter basename="/myWebsite/">
+      <BrowserRouter basename={import.meta.env.MODE === "domain" ? "/" : "/myWebsite/"}>
         <Routes>
           <Route path="/" element={<MainPage/>} />
           <Route path="*" element={<ErrorPage />} />
