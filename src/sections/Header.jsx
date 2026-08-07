@@ -39,8 +39,8 @@ function Header() {
       </h2>
 
       <p className="max-w-3xl mb-7 font-light md:text-xl text-(--txt1) md:text-center">
-        Are you looking for an Engineer with a sense of humor and a love for
-        coding? Lucky you! You've found the perfect match.
+        Are you looking for an Engineer with {/*a sense of humor and*/} a love for coding?
+        <br/> Lucky you! You've found the perfect match.
       </p>
 
       <div className="flex flex-col sm:flex-row sm:justify-center gap-y-4 sm:gap-x-4

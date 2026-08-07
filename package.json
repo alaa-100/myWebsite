@@ -8,13 +8,10 @@
     "dev": "vite",
     "lint": "eslint .",
     "preview": "vite preview",
-
     "build": "vite build",
     "build:domain": "vite build --mode domain",
-
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
-
     "predeploy:domain": "npm run build:domain",
     "deploy:domain": "gh-pages -d dist -b domain"
   },

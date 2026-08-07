@@ -8,6 +8,8 @@ function ThemePalette() {
       <div className="group relative h-10 w-10">
         {/* Dark */}
         <button
+          type="button"
+          aria-label="Switch to dark theme"
           onClick={() => setTheme("dark")}
           className="
             absolute top-0 left-0 z-1
@@ -20,6 +22,8 @@ function ThemePalette() {
 
         {/* Pink */}
         <button
+          type="button"
+          aria-label="Switch to pink theme"
           onClick={() => setTheme("pink")}
           className="
             absolute top-0 left-0
@@ -32,6 +36,8 @@ function ThemePalette() {
 
         {/* Light */}
         <button
+          type="button"
+          aria-label="Switch to light theme"
           onClick={() => setTheme("light")}
           className="
             absolute top-0 left-0

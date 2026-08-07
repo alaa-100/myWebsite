@@ -9,10 +9,10 @@ function Footer() {
                 </p>
             </div>
             <div className="flex gap-2 sm:gap-3">
-                <a href="https://www.github.com/alaa-100/" className="pt-1"> 
+                <a href="https://www.github.com/alaa-100/" target="_blank" rel="noopener noreferrer" aria-label="Visit Alaa Reda on GitHub" className="pt-1"> 
                     <Icon icon="mingcute:github-fill" color="var(--txt1)" width="18" height="18" className="sm:w-5 sm:h-5" />
                 </a>
-                <a href="https://www.linkedin.com/in/alaareda1/">
+                <a href="https://www.linkedin.com/in/alaareda1/" target="_blank" rel="noopener noreferrer" aria-label="Visit Alaa Reda on LinkedIn">
                     <Icon icon="eva:linkedin-fill" color="var(--txt1)" width="20" height="20" className="sm:w-6 sm:h-6" />
                 </a>
             </div>

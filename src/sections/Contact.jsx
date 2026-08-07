@@ -27,34 +27,34 @@ function Contact(){
             </div>
         </section>
         <section className="bg-(--l1) py-12 sm:py-16 md:py-20 lg:py-30">
-            <dl className="flex flex-col sm:flex-row gap-4 sm:gap-6 md:gap-8 justify-center items-center px-4">
-                <div className="flex flex-col items-center">
-                    <dt className="font-extrabold text-2xl sm:text-3xl md:text-4xl mb-2">
+            <ul className="flex flex-col sm:flex-row gap-4 sm:gap-6 md:gap-8 justify-center items-center px-4 list-none">
+                <li className="flex flex-col items-center">
+                    <p className="font-extrabold text-2xl sm:text-3xl md:text-4xl mb-2">
                         EMAIL ME
-                    </dt>
-                    <dd className="text-sm sm:text-base">
-                        <a  href="mailto: alaaredaa101@gmail.com" className="text-(--btn1) font-medium">
+                    </p>
+                    <div className="text-sm sm:text-base">
+                        <a href="mailto: alaaredaa101@gmail.com" target="_blank" rel="noopener noreferrer" className="text-(--btn1) font-medium">
                             alaaredaa101@gmail.com
                         </a>
                         <Icon icon="mdi:arrow-right" color="var(--btn1)" width="16" height="16" className="inline sm:w-5 sm:h-5"/>
-                    </dd>
-                </div>
-                <div className="flex flex-col items-center">
-                    <dt className="font-extrabold text-2xl sm:text-3xl md:text-4xl mb-2">
+                    </div>
+                </li>
+                <li className="flex flex-col items-center">
+                    <p className="font-extrabold text-2xl sm:text-3xl md:text-4xl mb-2">
                         CALL ME
-                    </dt>
-                    <dd className="text-sm sm:text-base">
-                        <a  href="tel:+20109785060" className="text-(--btn1) font-medium">
+                    </p>
+                    <div className="text-sm sm:text-base">
+                        <a href="tel:+20109785060" className="text-(--btn1) font-medium">
                             +20l097850630
                         </a>
-                    </dd>
-                </div>
-                <div className="pl-2 sm:pl-4 sm:self-start">
-                        <a  href="https://www.linkedin.com/in/alaareda1/">
-                            <Icon icon="eva:linkedin-fill" width="36" height="36" className="sm:w-12 sm:h-12"/>
-                        </a>
-                </div>
-            </dl>
+                    </div>
+                </li>
+                <li className="pl-2 sm:pl-4 sm:self-start">
+                    <a href="https://www.linkedin.com/in/alaareda1/" target="_blank" rel="noopener noreferrer" aria-label="Visit Alaa Reda on LinkedIn">
+                        <Icon icon="eva:linkedin-fill" width="36" height="36" className="sm:w-12 sm:h-12"/>
+                    </a>
+                </li>
+            </ul>
         </section>
         </>
     )
